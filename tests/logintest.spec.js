@@ -10,7 +10,7 @@ test('logintest', async ({page})=>{
 
 });
 
-/*test.only('logintest1', async ({page}) =>{
+/*test('logintest1', async ({page}) =>{
 
   await page.goto("https://www.google.com/");
 
@@ -39,7 +39,7 @@ await page.waitForTimeout(5000);*/
 
 
 
-test.only('Handle About and Store links', async ({ page }) => {
+test('Handle About and Store links', async ({ page }) => {
 
     await page.goto('https://www.google.com');
 

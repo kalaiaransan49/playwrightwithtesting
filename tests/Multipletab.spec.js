@@ -25,7 +25,7 @@ await newTab.close();
 
 })
 
-test.only("Handle multiple windows", async ({ page: Page }) => 
+test("Handle multiple windows", async ({ page: Page }) => 
     
     {
 const browser= await chromium.launch({headless :false});
