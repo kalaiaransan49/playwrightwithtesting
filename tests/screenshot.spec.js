@@ -11,7 +11,7 @@ test('screenshot test', async ({page}) => {
     //await page.screenshot({'path':'fullpage_screenshot.png', fullpage: true});
 });
     
-test.only('visual regression test;', async ({page}) => {
+test('visual regression test;', async ({page}) => {
 
    await page.goto('https://rahulshettyacademy.com/AutomationPractice/');
 
