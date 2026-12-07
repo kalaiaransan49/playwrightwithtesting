@@ -49,5 +49,4 @@ test('Automation Practise Exercise', async({page})=>{
       await page.getByRole('link', { name: 'Continue' }).click();
 
 
-})
-
+});
